@@ -172,24 +172,51 @@ const prokerData = [
         tahun: '2026',
         tim: 'Pengurus HIMAPIPA 2026'
     },
-    // {
-    //     id: 4,
-    //     divisi: 'ppa',
-    //     judul: 'Cromoshom',
-    //     deskripsi: 'Lomba karya ilmiah tingkat nasional dengan tema inovasi media pembelajaran sains berbasis kearifan lokal Madura.',
-    //     foto: 'https://via.placeholder.com/400x280/00A6E7/FFFFFF?text=Duta+Mahasiswa',
-    //     tanggal: '5 Juni 2024',
-    //     tim: 'Pengurus HIMAPIPA 2026'
-    // },
-    // {
-    //     id: 5,
-    //     divisi: 'kaderisasi',
-    //     judul: 'Kompas ',
-    //     deskripsi: 'Kompetisi ide kreatif untuk solusi pendidikan sains.',
-    //     foto: 'https://via.placeholder.com/400x280/C0007A/FFFFFF?text=Inovasi+Pendidikan',
-    //     tanggal: '28 Februari 2024',
-    //     tim: 'Pengurus HIMAPIPA 2026'
-    // },
+    {
+        id: 4,
+        divisi: 'ppa',
+        judul: 'Cromoshom 10th',
+        deskripsi: 'Lomba karya ilmiah tingkat nasional dengan tema inovasi media pembelajaran sains berbasis kearifan lokal Madura.',
+        foto: 'https://via.placeholder.com/400x280/00A6E7/FFFFFF?text=Duta+Mahasiswa',
+        tanggal: '2026',
+        tim: 'Pengurus HIMAPIPA 2026 & Oprec'
+    },
+    {
+        id: 5,
+        divisi: 'kaderisasi',
+        judul: 'Kompas ',
+        deskripsi: 'Kompetisi ide kreatif untuk solusi pendidikan sains.',
+        foto: 'https://via.placeholder.com/400x280/C0007A/FFFFFF?text=Inovasi+Pendidikan',
+        tanggal: '2026',
+        tim: 'Pengurus HIMAPIPA 2026'
+    },
+    {
+        id: 6,
+        divisi: 'pmb',
+        judul: 'Science Education Mounth 14th ',
+        deskripsi: 'Kompetisi ide kreatif untuk solusi pendidikan sains.',
+        foto: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrayiqsUiyL5S3oasrJ-3b8OZwt76i0k97sWrp2tc7nwFmgtP1rMcOfTPZK0uwgeifC64Uqv0b35x6qs-_GX2EcaQ-Xx9dOom-LMWoOcOvG5r40PEOHEoqJLBsTz0TZtykuaGcXZYAHljza3qLhsuwMCn448G6EVCJpwgTYykMIbDuPAsVSono-8cgHZE/s320/semdok.png',
+        tanggal: '2026',
+        tim: 'Pengurus HIMAPIPA 2026 & Oprec'
+    },
+    {
+        id: 7,
+        divisi: 'infokom',
+        judul: 'Education Training Center',
+        deskripsi: 'Kompetisi ide kreatif untuk solusi pendidikan sains.',
+        foto: ' https://via.placeholder.com/400x280/3b82f6/FFFFFF?text=Inovasi+Pendidikan',
+        tanggal: '2026',
+        tim: 'Pengurus HIMAPIPA 2026'
+    },
+    {
+        id: 8,
+        divisi: 'keagamaan',
+        judul: 'santunan',
+        deskripsi: 'Kompetisi ide kreatif untuk solusi pendidikan sains.',
+        foto: 'https://via.placeholder.com/400x280/C0007A/FFFFFF?text=Inovasi+Pendidikan',
+        tanggal: '28 Februari 2024',
+        tim: 'Pengurus HIMAPIPA 2026'
+    },
 ];
 
 const prokerColorMap = {
