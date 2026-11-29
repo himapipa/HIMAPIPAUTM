@@ -176,17 +176,17 @@ const prokerData = [
         id: 4,
         divisi: 'ppa',
         judul: 'Cromoshom 10th',
-        deskripsi: 'Lomba karya ilmiah tingkat nasional dengan tema inovasi media pembelajaran sains berbasis kearifan lokal Madura.',
-        foto: 'https://via.placeholder.com/400x280/00A6E7/FFFFFF?text=Duta+Mahasiswa',
+        deskripsi: 'Olimpiade Science SMA Jawa-Bali.',
+        foto: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFRFNseBd1hzBLWYGIvkk0_oAJ-g4kQPbcEcKbV_Xb98vsZndHjiB3GjqqMoogiiMcNgN-XItmcsjUqOLLoyC7Ms0uqUZ07-FFn3KKu4lETBg_JBwLMTGqPkoknu9Hmflm2djEtmIm8fTIK1-p2n5jO4_q_pwxLzwzOPbDCOxVX1SZxxBWERxahHpJ0H4/s320/2.png',
         tanggal: '2026',
         tim: 'Pengurus HIMAPIPA 2026 & Oprec'
     },
     {
         id: 5,
         divisi: 'kaderisasi',
-        judul: 'Kompas ',
-        deskripsi: 'Kompetisi ide kreatif untuk solusi pendidikan sains.',
-        foto: 'https://via.placeholder.com/400x280/C0007A/FFFFFF?text=Inovasi+Pendidikan',
+        judul: 'Science Vol.2',
+        deskripsi: 'Makrap bersama mahasiswa pendidikan IPA.',
+        foto: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDh4lRB_dbmrJ91zUm898k3cYCN8jlhJd9-o2OC3MyxKNytbxQWCSrAI5H6yheJvBrakJ17eKBM-zlWMbY6S_bNoBd0f65lkkDuaYXibULdBnbyuKIXAPGuAYNpbMrCJDqrJTZzVxbJe2BtTBMtWXlcoWWw6DwTL1A7fIvEvh8Mc2ETubi5Z3ZeISEwUk/s320/1.png',
         tanggal: '2026',
         tim: 'Pengurus HIMAPIPA 2026'
     },
@@ -203,8 +203,8 @@ const prokerData = [
         id: 7,
         divisi: 'infokom',
         judul: 'Education Training Center',
-        deskripsi: 'Kompetisi ide kreatif untuk solusi pendidikan sains.',
-        foto: ' https://via.placeholder.com/400x280/3b82f6/FFFFFF?text=Inovasi+Pendidikan',
+        deskripsi: 'Webinar Pendidikan IPA.',
+        foto: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCuftLAqkI_Ji7esy9vgRgp-uAEGoIi3mGg4P3py9RFnSBioFpeGjVBKR2Tt1j5j0XFDNkgsEF9pCIXp4tAg4Y_zGBwW5URIFDqiv2maC8lZoA_LovaFQQxA1JWSyh2_MGN7Ty606Qf-5mFYQ0VE7WyBNJaUT5U1AVAhbft7WgAHKYIbPyuvvf2M2zh9k/s320/etc.png',
         tanggal: '2026',
         tim: 'Pengurus HIMAPIPA 2026'
     },
@@ -212,8 +212,8 @@ const prokerData = [
         id: 8,
         divisi: 'keagamaan',
         judul: 'santunan',
-        deskripsi: 'Kompetisi ide kreatif untuk solusi pendidikan sains.',
-        foto: 'https://via.placeholder.com/400x280/C0007A/FFFFFF?text=Inovasi+Pendidikan',
+        deskripsi: 'Santunan anak yatim.',
+        foto: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhD0DNDTwaeg2sdbD1We4OzIhIlTECZrO2TjH3Wcofn4A7A69o7ZgsB5umt9Tg_TnIqx1o-kQ8avQehujnNfefYfuUK0KBZlB1x9rhh3KBJGJIHASdv8keFwyjLOlW2KcZP4LSxpHgXs4M1HuJsXOuVwfXRlHwKWZwH2vTc6SaSbglNBzd0tRGNIjqHlEM/s320/Desain%20Tanpa%20Judul.png',
         tanggal: '28 Februari 2024',
         tim: 'Pengurus HIMAPIPA 2026'
     },
@@ -444,9 +444,202 @@ const prestasiData = [
         tanggal: '2026',
         foto: 'https://blogger.googleusercontent.com/img/a/AVvXsEhoiud9ksmJJubBhNvKE5_x5GBz8p2TSAiApum6fATUuJQkKTj15Ghhbd5Zfo9Jy8K3saFmnG9mcQRViplQTh2-DvcBi00OM_F615bGCGQzPF5mEWa81VHHPdL-gJ9kl9bkSafLY9s8ZQ6sl4ccMEX4sExgpsgfQXauUBxfREbNXQqJF-ogfwfz468w0ks'
     },
+    {
+        id: 19,
+        kategori: 'akademik',
+        judul: 'Gelar Doktor',
+        deskripsi: 'selamat atas gelar Doktor yang telah diraih oleh Ibu Dr. Wiwin Puspita Hadi, S. Si., M. Pd.',
+        tanggal: '2026',
+        foto: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEYTUgb7zud2HhhqzidpuNEJSQQsTXW3MYzpl9-ufm5h41B6ndLF31Sz96T5p9tuK1j0J9o9tNSl76R0N8xLGF98qYqiAErwXp2f0-aKNN817DHMbtzYi14aFUH7vRNw_qzB7a7SQRh34XLbYnXKJyfmDphzIl_Bz4LEZw-k9JmFgCdUvNBd_pHrtZrXk/s1280/WhatsApp%20Image%202026-11-29%20at%2014.17.07.jpeg'
+    },
+    {
+        id: 20,
+        kategori: 'akademik',
+        judul: 'Koorprodi S2 Pendidikan IPA',
+        deskripsi: 'Terpilihnya sebagai Koorprodi S2 Pendidikan IPA.',
+        tanggal: '2026',
+        foto: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiis2ia2k8Q9w8I7xal2Xpu-QPntvtGyrSsMeejFa-G4-QoL0AzlvEEEoIK0_xXyrB3pzBkvAlVkytdvtLkdHQnF_71jwhyphenhyphenqu4A7SgIMQyIQfmafJPpfKNf2-gvFvSwZKUb0-X2QrD9Deyn5B9gRElD8VjqSpwNXLUm_VvHswB9h-vwMYih22pnMxsqLlE/s1280/WhatsApp%20Image%202026-11-29%20at%2014.17.07%20(1).jpeg'
+    },
+    {
+        id: 21,
+        kategori: 'akademik',
+        judul: 'WORLD INNOVATION FOR SUSTAINABILITY ESSAY COMPETITION',
+        deskripsi: 'Gold medal di WORLD INNOVATION FOR SUSTAINABILITY ESSAY COMPETITION.',
+        tanggal: '2026',
+        foto: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSJiF9qgvel7jUMZ8npD9X-10uQzHPPHLvoD07pSIFWgemwOj8HKCXflcfCa6qUaxtkxWwcmMh_y-3_hb28abblKCK3YolCR87E2yQGB76jPweXHF7_0EYmE5PMspEm2jXP8HRgKBu7_MYJnQ8PaW8f1x3pecxBDBts0SpeNFpyaIK2j1Kd6GseZ7YK_w/s1280/WhatsApp%20Image%202026-11-29%20at%2014.17.07%20(2).jpeg'
+    },
+    {
+        id: 22,
+        kategori: 'akademik',
+        judul: 'PEKAN ILMIAH NUSANTARA 2',
+        deskripsi: 'Juara umum PEKAN ILMIAH NUSANTARA 2.',
+        tanggal: '2026',
+        foto: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTH071rlBE8hXewuHjLWnBak3p_c8ykHk9iICmUbeImYPZhqZXJP1HP6FMdpWIgqoSWgVVtyvHeUgflfCdwlI7meH0HOX3KIFGkFnJaoG_vv8yuETHKvrN6ZucFjUtEWpSKg_9eML3IXIiQ196ryGtzMYtFwlqrbR-T53bzt7Ynl3wlsB5ti65sYxd458/s1280/WhatsApp%20Image%202026-11-29%20at%2014.17.08.jpeg'
+    },
+    {
+        id: 23,
+        kategori: 'akademik',
+        judul: 'PEKAN ILMIAH NUSANTARA 2',
+        deskripsi: 'Silver medal PEKAN ILMIAH NUSANTARA 2.',
+        tanggal: '2026',
+        foto: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-z7E_qQx8tDN1lyo5y6w2zp6Xi-w03UnTb3pXd9ARxIy6AYX1maGT6MU9Boz9sugsXdnhw2xJSjpfQCNo3zghe7QhYNoryyQNB4uuRmtUwkKDdkallrL4a7Q1IkmI_Nm8nYw07u21QDl8PFvhyRe0YCN97GaC2yf-06cGg80rirOH_mkUH9da8cMO0mw/s1280/WhatsApp%20Image%202026-11-29%20at%2014.17.09%20(1).jpeg'
+    },
+    {
+        id: 24,
+        kategori: 'akademik',
+        judul: 'PEKAN ILMIAH NUSANTARA 2',
+        deskripsi: 'Bronze medal PEKAN ILMIAH NUSANTARA 2.',
+        tanggal: '2026',
+        foto: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_jJJUNLIRe69neUqYpRsu7TzCObnkFhMwUVF7wbDu_sAPjW0L0YxjmMeaNBj4s6qndJgnoAiVFleOoeftuHO6SaDdFoYMfBkoGapEzHLsFgFck3OwNbodAyEQ-WsFcY9rWcNGrzQk7qwCIamB1IFjt_vtgQEQCmFVoOREJDjKQUIy0KVcd5WAvhqXrFU/s1280/WhatsApp%20Image%202026-11-29%20at%2014.17.09%20(2).jpeg'
+    },
+    {
+        id: 25,
+        kategori: 'akademik',
+        judul: 'JOGJA ESSAY COMPETITION',
+        deskripsi: 'Bronze & silver medal JOGJA ESSAY COMPETITION.',
+        tanggal: '2026',
+        foto: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLe3Yf9FMmDZYGorlWgWU-lXi-7EMiGU3w5q_2rtqBP0Uiksni4U6DDGh5gpoNrbxGpDbYAmjnRPiu6o495Lhb7U7E3svI3khUVMG4V1kZLfDw-R1FEETs10c9DrQr3Xaf493OXxHDWSFDeZ6RrY38-kLlzK1OjRYgaJH4z8D5TNYGaydq4V4bgjfTZlU/s1280/WhatsApp%20Image%202026-11-29%20at%2014.17.09%20(3).jpeg'
+    },
+    {
+        id: 26,
+        kategori: 'akademik',
+        judul: 'SAYEMBARA KARYA ESSAY NASIONAL 2026',
+        deskripsi: 'Juara umum SAYEMBARA KARYA ESSAY NASIONAL 2026.',
+        tanggal: '2026',
+        foto: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhsHJHKRtwFSaXu0xoSafwY2AMONaerYsG-acC0hBJ9cTekN9TBLwiLAybBrO6Dg7WGy1fLiAZIIJw4XoUmFqq8qmmxdckg92vjTA166lrvqg1ZnKK0_JmJvK7V-8cOUSh9vT6_g-l-NQ62Gn11Bz88bCRkQlbl4DPfFxUQLOsINQXmr0TBVWuRojS3Jsc/s1280/WhatsApp%20Image%202026-11-29%20at%2014.17.09.jpeg'
+    },
+    {
+        id: 27,
+        kategori: 'akademik',
+        judul: 'JOGJA ESSAY COMPETITION',
+        deskripsi: 'Bronze medal JOGJA ESSAY COMPETITION.',
+        tanggal: '2026',
+        foto: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjA5ddBtkqGr1acIqo8jeI0VgdbW94qgjUL3WqiF-6BCbkJ7xOCLUnS3Ztkfrm1PBzlk-_yZMVvq3ZwodH7KKnk9oOazInSs_ARP642qennczPIEUTqLXpNW-igqopoz_FN_Gia39xXj5fQoaMJ5t3kZTjI23kRf-2Q9LMW3OnQSwYhUhDQdjArSE6Q9sU/s1280/WhatsApp%20Image%202026-11-29%20at%2014.17.10%20(1).jpeg'
+    },
+    {
+        id: 28,
+        kategori: 'akademik',
+        judul: 'INTERNATIONAL FUTURE LEADERS COMPETITION',
+        deskripsi: 'Bronze medal INTERNATIONAL FUTURE LEADERS COMPETITION.',
+        tanggal: '2026',
+        foto: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzKopLNU6hGS7PVjKX84Mv56yfgPmO3UjBlf74o71uh6i-ztD1VJs-JqZGOtcA9FtLSJjp24Ctp-BqAx0JFs698XoQYSgVx0xi5WNGsQ-AgZCSgfmhQUGls0l6cvUqgDkj1adskyiTkcCWb08U5nDTdi9hkGediyvNmj0EqKzZ7hyO0JHOB5mSxy1MpM0/s1280/WhatsApp%20Image%202026-11-29%20at%2014.17.10%20(2).jpeg'
+    },
+    {
+        id: 29,
+        kategori: 'akademik',
+        judul: 'TOBA ESSAY COMPETITION',
+        deskripsi: 'Juara 3 & gold medal TOBA ESSAY COMPETITION.',
+        tanggal: '2026',
+        foto: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTsmTkWtWpLjEXgVYHBTUlJoVPeVqFyjBYC15p3iyxbTJJw4LeJvlZ7lx6nyqkvOrzKEiRW0lKU0iSFZcSTrE9GNvqOwhM4FvAVjcxAtIcbndAoS6PLdaY992-4fyClV_iNpgWZuNwYO00LV_tnrAhHBXBkIf6GDijxesGc_vI4hruPss7e9hmEIrxFrA/s1600/WhatsApp%20Image%202026-11-29%20at%2014.17.10%20(3).jpeg'
+    },
+    {
+        id: 30,
+        kategori: 'akademik',
+        judul: 'JOGJA ESSAY COMPETITION',
+        deskripsi: 'Bronze medal JOGJA ESSAY COMPETITION.',
+        tanggal: '2026',
+        foto: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5hvLKU6ORXM9YDnWYy2cj6z0He43Wz2DQ8v7alGH7E5qejznGTwK_TktZeBUut5aPiz0uI1kfgv4Leky2Y8uVqtL3cqPnfLxHXkv1x_n1gz2l_jtDv8BGQLVwqOeWImQNOAs1mfTnGgAra0q3OCUZ7PFikHChPPjeKaLNnBnFGchHiGMMOkCqu2vbSDM/s1280/WhatsApp%20Image%202026-11-29%20at%2014.17.10.jpeg'
+    },
+    {
+        id: 31,
+        kategori: 'akademik',
+        judul: 'NATIONAL EMPOWERMENT INNOVATION, RESEARCH AND ART 3',
+        deskripsi: 'Gold medal & best poster NATIONAL EMPOWERMENT INNOVATION, RESEARCH AND ART 3.',
+        tanggal: '2026',
+        foto: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtXpSSyZ3aqlxxKSUWa1HAQUBcRTw1OfP6cWIj2DyOqD1QlS67npgEOlXqHrLc6mtMOCV74hipSV795JXT5z6MCHOirVq3qnEsm3XiDnvkCOJi2jn_r212TodeqynPW9SoS47G1KmPyotrMLmIJVSsFFHdbpKTjhwIAdpfhpaek7yMbE9wjHM0PkHogYA/s1280/WhatsApp%20Image%202026-11-29%20at%2014.17.11%20(1).jpeg'
+    },
+    {
+        id: 32,
+        kategori: 'akademik',
+        judul: 'NATIONAL ESSAY COMPETITION 3',
+        deskripsi: 'Bronze medal, Silver medal, & Favorite paper NATIONAL ESSAY COMPETITION 3.',
+        tanggal: '2026',
+        foto: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi2zzn-SVSEF4D8pFpJ3X5e3O1yMEu8r0Bl8LpOJKAIjgCosiFBjF820ArLsMMsRf9ixhQgSPZFB92yWbe4hVyI7IUQ8PLqZeKXJS0Uj6oXDSpbzItSYkq86WZ-hez4k6f3vRMB6XiYluYtoX6YvHhqbwlqFQ2p9kkitkBxFKMeToxKwjRbgtc8hkBaVQY/s1280/WhatsApp%20Image%202026-11-29%20at%2014.17.11%20(2).jpeg'
+    },
+    {
+        id: 33,
+        kategori: 'akademik',
+        judul: 'INTERNATIONAL STEM PROJECT COMPETITION',
+        deskripsi: 'Juara 1 INTERNATIONAL STEM PROJECT COMPETITION.',
+        tanggal: '2026',
+        foto: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNnou6pyE0DZNf8L8XkUrQup4PbxrZT4G6q5x68br9FhCs11XwwCc1ls0vey6RSUwVbB0nQVAf5gm91eX6QEgEReRNxts22PAhaXrPEyzaLC7uKeOQMdKn_FBEPRWr66huE5sFRDD4M0pLSYFYA4uO-iVaENknhu_RyfIcvUTOjZrEmdfjU7DP9wOskBU/s1280/WhatsApp%20Image%202026-11-29%20at%2014.17.11%20(3).jpeg'
+    },
+    {
+        id: 34,
+        kategori: 'akademik',
+        judul: 'IDEA FESTIVAL 6',
+        deskripsi: 'Bronze medal IDEA FESTIVAL 6.',
+        tanggal: '2026',
+        foto: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhx59E7n7PoofXQzyp2lfU2-6Lk3VTCkL4_piynqxWCsTdYrLyJaMkdxs5V-EpxWz5jzHaqNi4vP7jEjYgWBH8U20XwldQs-zl-QJUpQalCaLqrHx8UhIkwmNZKJ6xH4U65dbHwtsKURL8g1mKJpnIokxQeGD1rlWE5dOEQbpe4JcephIXS4DjxcsgFUIw/s1600/WhatsApp%20Image%202026-11-29%20at%2014.17.11%20(4).jpeg'
+    },
+    {
+        id: 35,
+        kategori: 'akademik',
+        judul: 'SUSTAINABLE EDUCATION 2026',
+        deskripsi: 'Silver medal SUSTAINABLE EDUCATION 2026.',
+        tanggal: '2026',
+        foto: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWr1Sy6ok5phiI_nnCvuAAtW1kycp7V_WRky5dWCHVE5dYvQqTQ_1E5XmiY4c99zEzhjbqMzdSUzjezsEwoaLU5_xp9d5I_h2HB3B3faL8T8YJJMNDLwZ1RGYAIcZDAtQnim-lyVSLqK9fuo9xEYzVm3bBiPjmAcOds7qeU2KUgg4SmNViGNMj5geKVaU/s1040/WhatsApp%20Image%202026-11-29%20at%2014.17.11.jpeg'
+    },
+    {
+        id: 36,
+        kategori: 'akademik',
+        judul: 'FORUM INDONESIA MUDA 3',
+        deskripsi: 'Silver medal FORUM INDONESIA MUDA 3.',
+        tanggal: '2026',
+        foto: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQeYVYs2wfWEHyYdrFotn-fx2TYlL7-AQHlCfvetPS5fAhEF_v6myETacF2Cj7ms-_5f8hUjn7NInQ5VyA2JCJushtshtkxluZ-L9SV0HLwaWyGd6yI7ms42xfPgvSEXxlmL46Zlce_T64SJLhq9y_HPD22xZXIcaTirR496_rPdJ110vVkEnqUFNLFTI/s1600/WhatsApp%20Image%202026-11-29%20at%2014.17.12%20(1).jpeg'
+    },
+    {
+        id: 37,
+        kategori: 'akademik',
+        judul: 'AJANG FESTIVAL TALENTA PENDIDIKAN INDONESIA',
+        deskripsi: 'JUARA 1 MEDIA DIGITAL AJANG FESTIVAL TALENTA PENDIDIKAN INDONESIA.',
+        tanggal: '2026',
+        foto: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguOT0c4apm0QE_BNs0uCrZNDpcvKaIey31uS9ax0sdxjpTRVnWBkwvJQAtPXinnvvgxUoGF9DKAOVDE2xvZ-cs7KL9QGvDSN0-0KGuu7Bg8AklbOUukSI2RX7AJll9S8hZu3FAx640vnoqcwYbpa8eKClR86uR6_6lscAfF7jM5BtS9bDjv9p7xUY_rcE/s1599/WhatsApp%20Image%202026-11-29%20at%2014.17.12%20(2).jpeg'
+    },
+    {
+        id: 38,
+        kategori: 'akademik',
+        judul: 'FORUM INDONESIA MUDA 3',
+        deskripsi: 'Bronze medal & Favorite poster FORUM INDONESIA MUDA 3.',
+        tanggal: '2026',
+        foto: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivDmnp49xyb6VZCiWZfHeW_rfVS9cqu5HP8IJpNEIkITeb3Njm-eQGDlZuVNbM8D8Q4zdaS2h_iFWiEcCzBExIvKrzrjKa7IXiqLwsZY1rVts368WEarcj3F5kcA76XgduskUh-8NhvEKSUj9SzseKd_M8J65b7OuUb0hVKRSTl9Q0C_HVTLnEGmYkvj8/s1600/WhatsApp%20Image%202026-11-29%20at%2014.17.12.jpeg'
+    },
+    {
+        id: 39,
+        kategori: 'akademik',
+        judul: 'Penghargaan ORMAWA',
+        deskripsi: 'ORMAWA FKIP TERBAIK 2026.',
+        tanggal: '2026',
+        foto: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzho6tp2bbI3BMnffNHQIZNCA6W6wFhDonEQgWESRnXS7UtcVf9eJqM2YWIjDSssLeInFwkanfZNXErLxnn0MTcu30sq8jKwzQ5iIxD5nHE0wsCoH2EaRwH176tS2nTYSjtye-5Jfam5PUMQ7iSjHnEyP93l7VaeK3_k67VX4dMMqtdVvbi5nU_odZ230/s1599/WhatsApp%20Image%202026-11-29%20at%2014.17.14%20(1).jpeg'
+    },
+    {
+        id: 40,
+        kategori: 'akademik',
+        judul: 'AJANG KREASI BUDAYA NASIONAL',
+        deskripsi: 'JUARA 2 LOMBA BUSINESS MODEL CANVAS AJANG KREASI BUDAYA NASIONAL.',
+        tanggal: '2026',
+        foto: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIrgkI3cmw_IhddHUxPrOga6Jbq6BUVr2fAAtCcYnCCmAndnbDtKS-PE9RTbgQfLc_FXvnm-Lx0JIdd2jSOeBHMiPpvEqvMXzDgBYoiAuHOFHbdYGr4C255_gPXrFS-8jxKpqy-JZ9Ve6_ImaV76dFlcdBhVr1alcjL4hPXTfz9Z7uvF7WlmDSKB9gPY8/s1280/WhatsApp%20Image%202026-11-29%20at%2014.17.14.jpeg'
+    },
+    {
+        id: 41,
+        kategori: 'akademik',
+        judul: 'Penganugerahan potre UTM',
+        deskripsi: 'WAKIL 1 POTRE DUTA KAMPUS UNIVERSITAS TRUNODJOYO MADURA 2026-2027.',
+        tanggal: '2026',
+        foto: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpojZIzyRPw2AQOFj3k7ty00OuGWHtFkqE0cB1iNhRgO7wAQJ_WOhB5pw0vjsMGfPhZNDM78JIRInPFllEf9dYCExjm97ufmekhcGx14pmDZBTwwiBBRzS3KrujpysZ21cbqiD8Aluox964way0N8x-aC3iBHzOPggG39vWGXPIhUTrrFzNjeeD7N1QEE/s1280/WhatsApp%20Image%202026-11-29%20at%2014.17.15.jpeg'
+    },
 
+    {
+        id: 42,
+        kategori: 'nonakademik',
+        judul: 'NIGHT PARTY ENGLISH WEEK UKM-F EXCELLENT 2026',
+        deskripsi: 'JUARA 1 BEST SUPPORTER NIGHT PARTY ENGLISH WEEK UKM-F EXCELLENT 2026.',
+        tanggal: '15 Agustus 2025',
+        tim: 'Tim Olahraga HIMAPIPA',
+        foto: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRG2kXzudqggUgrN_y-Sa-wRtxVfYj11e1KKXumGKRflvdssnVaBvc-6WXfOE9FAgZgQWLmIW9EdgBoKUaZufYeBhTIMdzNVm7t-Pv76GeCRZmdtglIYurP8iCgUPRzLeovRrbx8Yw_dCNFeeAMsuyoUyKKQJng1jkn77a90uQfxmFps9n-o7QlbjoAx0/s1599/WhatsApp%20Image%202026-11-29%20at%2014.17.14%20(2).jpeg'
+    }
     // {
-    //     id: 18,
+    //     id: 42,
     //     kategori: 'nonakademik',
     //     judul: 'Juara 1 Futsal Antar Jurusan',
     //     deskripsi: 'Memenangkan turnamen futsal tahunan tingkat fakultas dengan rekor tak terkalahkan.',
